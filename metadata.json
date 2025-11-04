@@ -1,0 +1,7 @@
+{
+  "name": "Muslims Guide",
+  "description": "A bilingual Islamic lifestyle companion app that helps Muslims pray, read Quran, follow Hadith and Sunnah, track fasting and tasbeeh, view Qibla direction, and get analytics for spiritual growth.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
